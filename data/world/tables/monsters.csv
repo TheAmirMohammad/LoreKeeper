@@ -1,0 +1,17 @@
+id,name,region,level,hp,version_from,version_to,access
+cinder-wolf,Cinder Wolf,Cinderport,4,120,1.0,,public
+ash-wraith,Ash Wraith,Hollowmere,12,340,1.0,,public
+magma-golem,Magma Golem,Slag Wastes,18,900,1.0,,public
+slag-crawler,Slag Crawler,Slag Wastes,14,410,1.0,,public
+ember-bat,Ember Bat,Cinderport,3,60,1.0,,public
+peak-harpy,Peak Harpy,Ashen Peaks,22,520,1.0,,public
+bog-lurker,Bog Lurker,Hollowmere,10,300,1.0,,public
+ash-warden-scout,Ash Warden Scout,Cinderport,8,250,1.0,,public
+obsidian-sentinel,Obsidian Sentinel,Ashen Peaks,26,1300,1.0,,public
+flame-moth,Flame Moth,Cinderport,2,40,1.0,,public
+char-hound,Char Hound,Slag Wastes,16,380,1.0,,public
+hollow-stag,Hollow Stag,Hollowmere,9,280,1.0,,public
+peak-yeti,Peak Yeti,Ashen Peaks,24,980,1.0,,public
+tar-slime,Tar Slime,Slag Wastes,6,150,1.0,,public
+ember-drake,Ember Drake,Ashen Peaks,29,2600,1.0,,public
+hollow-regent,Hollow Regent,Void Rift,35,9000,1.3,,internal
