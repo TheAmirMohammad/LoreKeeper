@@ -1,0 +1,391 @@
+[
+  {
+    "id": "whispers-in-the-glass",
+    "title": "Whispers in the Glass",
+    "region": "Hollowmere",
+    "level": 20,
+    "steps": [
+      "Speak to Sister Vey in Hollowmere",
+      "Collect 5 glass shards from Ash Wraiths",
+      "Return the shards to Sister Vey",
+      "Defeat the Glass Echo"
+    ],
+    "reward": "Wraithglass Dagger",
+    "version_from": "1.2",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "the-last-forge",
+    "title": "The Last Forge",
+    "region": "Cinderport",
+    "level": 5,
+    "steps": [
+      "Speak to Maren in Cinderport",
+      "Light the beacon at the old forge",
+      "Report to the Forgeguild"
+    ],
+    "reward": "Cinder Ring",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "into-the-rift",
+    "title": "Into the Rift",
+    "region": "Void Rift",
+    "level": 35,
+    "steps": [
+      "Enter the Void Rift",
+      "Defeat the Hollow Regent",
+      "Claim the Hollow Crown"
+    ],
+    "reward": "Hollow Crown",
+    "version_from": "1.3",
+    "version_to": "",
+    "access": "internal"
+  },
+  {
+    "id": "obsidian-passage-1",
+    "title": "Obsidian Passage 1",
+    "region": "Hollowmere",
+    "level": 26,
+    "steps": [
+      "Defeat the Ash Wraith",
+      "Report to the Forgeguild",
+      "Recover the lost ledger"
+    ],
+    "reward": "gold and Thorned Buckler",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "frostbitten-debt-2",
+    "title": "Frostbitten Debt 2",
+    "region": "Cinderport",
+    "level": 17,
+    "steps": [
+      "Collect 5 ash samples",
+      "Light the beacon at the old forge",
+      "Report to the Forgeguild",
+      "Return to Dunmore"
+    ],
+    "reward": "gold and a Cinder Ring",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "pale-hunt-3",
+    "title": "Pale Hunt 3",
+    "region": "Slag Wastes",
+    "level": 11,
+    "steps": [
+      "Escort the caravan through Slag Wastes",
+      "Return to Dunmore",
+      "Speak to Dunmore in Slag Wastes"
+    ],
+    "reward": "gold and experience",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "ember-debt-4",
+    "title": "Ember Debt 4",
+    "region": "Cinderport",
+    "level": 6,
+    "steps": [
+      "Escort the caravan through Cinderport",
+      "Speak to Garrow in Cinderport",
+      "Light the beacon at the old forge"
+    ],
+    "reward": "gold and experience",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "scorched-vigil-5",
+    "title": "Scorched Vigil 5",
+    "region": "Cinderport",
+    "level": 17,
+    "steps": [
+      "Defeat the Flame Moth",
+      "Return to Pell",
+      "Report to the Forgeguild",
+      "Recover the lost ledger"
+    ],
+    "reward": "gold and a Cinder Ring",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "brittle-errand-6",
+    "title": "Brittle Errand 6",
+    "region": "Slag Wastes",
+    "level": 24,
+    "steps": [
+      "Light the beacon at the old forge",
+      "Speak to Ilse in Slag Wastes",
+      "Return to Ilse",
+      "Report to the Forgeguild"
+    ],
+    "reward": "gold and Frostbitten Signet",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "crimson-errand-7",
+    "title": "Crimson Errand 7",
+    "region": "Cinderport",
+    "level": 28,
+    "steps": [
+      "Escort the caravan through Cinderport",
+      "Return to Sister Vey",
+      "Report to the Forgeguild"
+    ],
+    "reward": "gold and Ashen Buckler",
+    "version_from": "1.1",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "ember-errand-8",
+    "title": "Ember Errand 8",
+    "region": "Ashen Peaks",
+    "level": 19,
+    "steps": [
+      "Recover the lost ledger",
+      "Return to Old Tolk",
+      "Escort the caravan through Ashen Peaks"
+    ],
+    "reward": "gold and experience",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "ember-passage-9",
+    "title": "Ember Passage 9",
+    "region": "Ashen Peaks",
+    "level": 15,
+    "steps": [
+      "Escort the caravan through Ashen Peaks",
+      "Light the beacon at the old forge",
+      "Recover the lost ledger",
+      "Defeat the Peak Yeti"
+    ],
+    "reward": "gold and a Cinder Ring",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "crimson-hunt-10",
+    "title": "Crimson Hunt 10",
+    "region": "Slag Wastes",
+    "level": 22,
+    "steps": [
+      "Report to the Forgeguild",
+      "Escort the caravan through Slag Wastes",
+      "Collect 6 ash samples"
+    ],
+    "reward": "gold and Hollow Vest",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "pale-debt-11",
+    "title": "Pale Debt 11",
+    "region": "Slag Wastes",
+    "level": 4,
+    "steps": [
+      "Collect 7 ash samples",
+      "Defeat the Slag Crawler",
+      "Report to the Forgeguild",
+      "Recover the lost ledger",
+      "Escort the caravan through Slag Wastes"
+    ],
+    "reward": "gold and experience",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "brittle-hunt-12",
+    "title": "Brittle Hunt 12",
+    "region": "Hollowmere",
+    "level": 12,
+    "steps": [
+      "Light the beacon at the old forge",
+      "Collect 8 ash samples",
+      "Report to the Forgeguild",
+      "Escort the caravan through Hollowmere"
+    ],
+    "reward": "gold and a Cinder Ring",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "ashen-errand-13",
+    "title": "Ashen Errand 13",
+    "region": "Ashen Peaks",
+    "level": 15,
+    "steps": [
+      "Speak to Maren in Ashen Peaks",
+      "Return to Maren",
+      "Light the beacon at the old forge"
+    ],
+    "reward": "gold and a Cinder Ring",
+    "version_from": "1.1",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "frostbitten-errand-14",
+    "title": "Frostbitten Errand 14",
+    "region": "Ashen Peaks",
+    "level": 16,
+    "steps": [
+      "Defeat the Obsidian Sentinel",
+      "Collect 3 ash samples",
+      "Escort the caravan through Ashen Peaks"
+    ],
+    "reward": "gold and experience",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "ironbound-errand-15",
+    "title": "Ironbound Errand 15",
+    "region": "Slag Wastes",
+    "level": 9,
+    "steps": [
+      "Escort the caravan through Slag Wastes",
+      "Report to the Forgeguild",
+      "Light the beacon at the old forge"
+    ],
+    "reward": "gold and a Cinder Ring",
+    "version_from": "1.1",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "slag-hunt-16",
+    "title": "Slag Hunt 16",
+    "region": "Slag Wastes",
+    "level": 14,
+    "steps": [
+      "Speak to Brannoch in Slag Wastes",
+      "Report to the Forgeguild",
+      "Escort the caravan through Slag Wastes",
+      "Defeat the Char Hound",
+      "Return to Brannoch"
+    ],
+    "reward": "gold and experience",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "brittle-hunt-17",
+    "title": "Brittle Hunt 17",
+    "region": "Ashen Peaks",
+    "level": 24,
+    "steps": [
+      "Return to Maren",
+      "Report to the Forgeguild",
+      "Light the beacon at the old forge"
+    ],
+    "reward": "gold and Ashen Treads",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "gilded-hunt-18",
+    "title": "Gilded Hunt 18",
+    "region": "Hollowmere",
+    "level": 9,
+    "steps": [
+      "Light the beacon at the old forge",
+      "Report to the Forgeguild",
+      "Return to Maren",
+      "Defeat the Bog Lurker",
+      "Recover the lost ledger"
+    ],
+    "reward": "gold and a Cinder Ring",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "sunken-debt-19",
+    "title": "Sunken Debt 19",
+    "region": "Hollowmere",
+    "level": 26,
+    "steps": [
+      "Return to Brannoch",
+      "Defeat the Ash Wraith",
+      "Recover the lost ledger",
+      "Speak to Brannoch in Hollowmere"
+    ],
+    "reward": "gold and Brittle Bulwark",
+    "version_from": "1.1",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "molten-hunt-20",
+    "title": "Molten Hunt 20",
+    "region": "Cinderport",
+    "level": 21,
+    "steps": [
+      "Return to Pell",
+      "Speak to Pell in Cinderport",
+      "Escort the caravan through Cinderport"
+    ],
+    "reward": "gold and Smoldering Buckler",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "frostbitten-errand-21",
+    "title": "Frostbitten Errand 21",
+    "region": "Hollowmere",
+    "level": 25,
+    "steps": [
+      "Light the beacon at the old forge",
+      "Collect 7 ash samples",
+      "Recover the lost ledger"
+    ],
+    "reward": "gold and Scorched Treads",
+    "version_from": "1.1",
+    "version_to": "",
+    "access": "public"
+  },
+  {
+    "id": "ironbound-passage-22",
+    "title": "Ironbound Passage 22",
+    "region": "Ashen Peaks",
+    "level": 28,
+    "steps": [
+      "Defeat the Peak Yeti",
+      "Speak to Garrow in Ashen Peaks",
+      "Recover the lost ledger",
+      "Light the beacon at the old forge"
+    ],
+    "reward": "gold and Obsidian Ward",
+    "version_from": "1.0",
+    "version_to": "",
+    "access": "public"
+  }
+]
