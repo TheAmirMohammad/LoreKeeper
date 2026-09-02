@@ -1,0 +1,34 @@
+<!doctype html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LoreKeeper</title>
+<style>
+body{font:16px system-ui;max-width:760px;margin:2rem auto;padding:0 1rem;background:#16120f;color:#eee}
+input,select,button{font:inherit;padding:.5rem;border-radius:6px;border:1px solid #555;background:#241d18;color:#eee}
+#q{width:100%;box-sizing:border-box;margin:.5rem 0}.row{display:flex;gap:.5rem}
+.msg{background:#241d18;border-radius:8px;padding:.75rem;margin:.75rem 0;white-space:pre-wrap}
+.cite{color:#e8a35c;font-size:.85rem}.refused{border-left:4px solid #c44}
+</style>
+<h1>LoreKeeper</h1>
+<p>Ask about the invented game <b>Ashfall</b>. Deterministic stub model: no LLM involved.</p>
+<input id="q" placeholder="What is the crit cap in version 1.2?">
+<div class="row">
+ <select id="v"><option value="">any version</option><option>1.0</option><option>1.1</option><option>1.2</option></select>
+ <button id="go">Ask</button>
+</div>
+<div id="out"></div>
+<script>
+const out=document.getElementById('out');
+async function ask(){
+  const q=document.getElementById('q').value, v=document.getElementById('v').value;
+  const r=await fetch('/ask',{method:'POST',headers:{'content-type':'application/json'},
+    body:JSON.stringify({question:q,version:v||null})});
+  const d=await r.json(), el=document.createElement('div');
+  el.className='msg'+(d.refused?' refused':'');
+  el.textContent=(d.answer||JSON.stringify(d));
+  const c=document.createElement('div');c.className='cite';
+  c.textContent=(d.citations||[]).map(x=>`[${x.chunk_id||x.source_id}] v${x.versions}`).join('  ');
+  el.appendChild(c);out.prepend(el);
+}
+document.getElementById('go').onclick=ask;
+document.getElementById('q').onkeydown=e=>{if(e.key==='Enter')ask()};
+</script>
