@@ -1,0 +1,49 @@
+{
+  "cases": 36,
+  "pass_rate": 1.0,
+  "refusal_accuracy": 1.0,
+  "by_category": {
+    "changelog": {
+      "n": 1,
+      "pass": 1
+    },
+    "contradiction": {
+      "n": 3,
+      "pass": 3
+    },
+    "prose": {
+      "n": 12,
+      "pass": 12
+    },
+    "quest": {
+      "n": 1,
+      "pass": 1
+    },
+    "refusal": {
+      "n": 5,
+      "pass": 5
+    },
+    "sql": {
+      "n": 3,
+      "pass": 3
+    },
+    "staff": {
+      "n": 1,
+      "pass": 1
+    },
+    "table": {
+      "n": 3,
+      "pass": 3
+    },
+    "version": {
+      "n": 7,
+      "pass": 7
+    }
+  },
+  "latency_ms": {
+    "p50": 0.372,
+    "p95": 0.482,
+    "max": 1.408
+  },
+  "failures": []
+}
