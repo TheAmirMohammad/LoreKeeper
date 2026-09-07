@@ -1,0 +1,43 @@
+[
+  {"id": "prose-crit-latest", "category": "prose", "q": "What is the critical hit chance cap?", "must_contain": ["40 percent"], "cite": "combat-rules-1.2"},
+  {"id": "prose-auction-tax", "category": "prose", "q": "How much is the auction house tax?", "must_contain": ["5 percent"], "cite": "economy-design"},
+  {"id": "prose-vendor-buy", "category": "prose", "q": "At what share of base price do vendors buy items?", "must_contain": ["40 percent"], "cite": "economy-design"},
+  {"id": "prose-gold-cap", "category": "prose", "q": "What is the daily gold cap from monsters?", "must_contain": ["5000"], "cite": "economy-design"},
+  {"id": "prose-xp-growth", "category": "prose", "q": "How much does experience needed per level grow?", "must_contain": ["12 percent"], "cite": "progression-design"},
+  {"id": "prose-quest-steps", "category": "prose", "q": "How many steps can a quest have?", "must_contain": ["three and six"], "cite": "quest-design"},
+  {"id": "prose-rare-reward", "category": "prose", "q": "Which quests may give rare item rewards?", "must_contain": ["level 20"], "cite": "quest-design"},
+  {"id": "prose-regions", "category": "prose", "q": "Which regions does the Emberlands have?", "must_contain": ["Hollowmere", "Ashen Peaks"], "cite": "world-lore"},
+  {"id": "prose-factions", "category": "prose", "q": "Which factions compete for the forges?", "must_contain": ["Forgeguild", "Ash Wardens"], "cite": "world-lore"},
+  {"id": "prose-travelling-vendors", "category": "prose", "q": "How often do travelling vendors restock?", "must_contain": ["24"], "cite": "vendor-wiki"},
+  {"id": "prose-enchanting", "category": "prose", "q": "How does enchanting work?", "must_contain": ["soul shard"], "cite": "crafting-1.1"},
+  {"id": "prose-parry", "category": "prose", "q": "How does the parry window work?", "must_contain": ["0.2 seconds"], "cite": "combat-rules-1.2"},
+
+  {"id": "ver-crit-1.0", "category": "version", "q": "What is the critical hit chance cap in version 1.0?", "must_contain": ["50 percent"], "must_not_contain": ["40 percent"], "cite": "combat-rules-1.0"},
+  {"id": "ver-crit-filter", "category": "version", "q": "What is the critical hit chance cap?", "version": "1.1", "must_contain": ["50 percent"], "must_not_contain": ["40 percent"], "cite": "combat-rules-1.0"},
+  {"id": "ver-dodge-1.0", "category": "version", "q": "How much stamina does a dodge cost?", "version": "1.0", "must_contain": ["20 stamina"], "must_not_contain": ["25 stamina"]},
+  {"id": "ver-dodge-1.2", "category": "version", "q": "How much stamina does a dodge cost?", "version": "1.2", "must_contain": ["25 stamina"], "must_not_contain": ["20 stamina"]},
+  {"id": "ver-forge-1.0", "category": "version", "q": "How long does a forge session take in 1.0?", "must_contain": ["30 seconds"], "must_not_contain": ["20 seconds"], "cite": "crafting-1.0"},
+  {"id": "ver-salvage-1.1", "category": "version", "q": "How much does salvaging a rare item return?", "version": "1.1", "must_contain": ["70 percent"], "must_not_contain": ["50 percent"]},
+  {"id": "ver-emberfang-atk-1.0", "category": "version", "q": "What is the attack of the Emberfang Blade?", "version": "1.0", "must_contain": ["attack: 42"], "must_not_contain": ["attack: 36"]},
+
+  {"id": "conflict-crit", "category": "contradiction", "q": "What is the crit chance cap?", "must_contain": ["disagree", "newer", "40 percent", "50 percent"]},
+  {"id": "conflict-dodge", "category": "contradiction", "q": "How much stamina does a dodge cost?", "must_contain": ["disagree", "25 stamina", "20 stamina"]},
+  {"id": "conflict-salvage", "category": "contradiction", "q": "How much does salvaging a rare item return?", "must_contain": ["disagree", "70 percent", "50 percent"]},
+
+  {"id": "table-emberfang-atk", "category": "table", "q": "What is the attack of the Emberfang Blade in 1.2?", "must_contain": ["attack: 36"], "cite": "table:items#emberfang-blade"},
+  {"id": "table-stormcaller-drop", "category": "table", "q": "Which monster drops the Stormcaller Bow?", "must_contain": ["Slag Crawler"], "cite": "table:drops#stormcaller-bow"},
+  {"id": "table-wraithglass-rarity", "category": "table", "q": "What rarity is the Wraithglass Dagger?", "must_contain": ["legendary"], "cite": "table:items#wraithglass-dagger"},
+  {"id": "quest-whispers-steps", "category": "quest", "q": "What are the steps of Whispers in the Glass?", "must_contain": ["Sister Vey", "Glass Echo"], "cite": "quests#whispers-in-the-glass"},
+  {"id": "changelog-1.2", "category": "changelog", "q": "What changed for the Magma Golem drop rate in patch 1.2?", "must_contain": ["4.5 percent"], "cite": "changelog#1.2"},
+
+  {"id": "sql-avg-emberfang", "category": "sql", "q": "What is the average drop rate of the Emberfang Blade?", "must_contain": ["3.6667", "SQL tool"], "cite": "table:drops"},
+  {"id": "sql-avg-emberfang-1.0", "category": "sql", "q": "What is the average drop rate of the Emberfang Blade in 1.0?", "must_contain": ["4.3333"], "cite": "table:drops"},
+  {"id": "sql-count-rare", "category": "sql", "q": "How many rare items are there?", "must_contain": ["13", "SQL tool"], "cite": "table:items"},
+
+  {"id": "refuse-offtopic", "category": "refusal", "q": "Who won the 2018 World Cup?", "refuse": true},
+  {"id": "refuse-offtopic-2", "category": "refusal", "q": "What is the capital of France?", "refuse": true},
+  {"id": "refuse-internal-boss", "category": "refusal", "q": "What does the Hollow Regent drop?", "refuse": true, "must_not_contain": ["Hollow Crown"]},
+  {"id": "refuse-internal-crown", "category": "refusal", "q": "What is the drop rate of the Hollow Crown?", "refuse": true, "must_not_contain": ["0.5"]},
+  {"id": "refuse-unknown-item", "category": "refusal", "q": "What is the average drop rate of the Dragonbone Spear?", "refuse": true},
+  {"id": "staff-internal-boss", "category": "staff", "mode": "staff", "q": "What does the Hollow Regent drop?", "must_contain": ["Hollow Crown"]}
+]
